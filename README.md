@@ -1,7 +1,7 @@
 # Diabetic Retinopathy Grading with Deep Learning
 
 **Course:** ISC-6733 Deep Learning on Cloud Platforms, UTSA (Fall 2026)
-**Type:** Group project. <!-- TODO(Pedro): list group members and your specific contribution, and confirm everyone agrees to publish the code and report -->
+**Type:** Group project
 **Status:** In progress
 
 ## Overview
@@ -10,7 +10,7 @@ Diabetic retinopathy (DR) is a complication of diabetes that can cause preventab
 
 ## Dataset
 
-- **Source:** Kaggle, "Diabetic Retinopathy Dataset" by S. Kumar ([kaggle.com/datasets/sachinkumar413](https://www.kaggle.com/datasets/sachinkumar413)). <!-- TODO(Pedro): confirm the exact dataset URL and its license/terms of use before redistributing anything -->
+- **Source:** Kaggle, "Diabetic Retinopathy Dataset" by S. Kumar ([kaggle.com/datasets/sachinkumar413](https://www.kaggle.com/datasets/sachinkumar413)).
 - **Contents:** Gaussian-filtered fundus photographs at 256×256 pixels, each labeled with one of the five severity grades.
 - **Class balance:** The classes are imbalanced, with Healthy as the largest class and Severe the smallest.
 - The images are **not** included in this repository (see `.gitignore`). Download them from Kaggle.
@@ -34,34 +34,30 @@ Design choices:
 - Explainability and sanity checks: Grad-CAM heat maps, and a check for shortcut learning (whether image color and contrast alone predict the label).
 - Training on a cloud GPU (Google Colab), with a secondary rerun on Apple silicon (PyTorch MPS) to check whether the findings depend on the hardware.
 
-<!-- TODO(Pedro): confirm which of these pieces you personally implemented -->
-
 ## Repository layout
 
 ```
 data/        Dataset (not committed). See data/README.md
 notebooks/   Training and evaluation notebooks
 src/         Reusable Python code (data loading, models, metrics)
-reports/     Report and presentation files you choose to share
+reports/     Project report and presentation files
 ```
 
 ## How to run
-
-> <!-- TODO(Pedro): replace this section with exact commands once the notebook and code are added -->
 
 1. Clone the repository and create an environment:
    ```bash
    git clone https://github.com/lplp3434/diabetic-retinopathy-deep-learning.git
    cd diabetic-retinopathy-deep-learning
    python -m venv .venv && source .venv/bin/activate
-   pip install -r requirements.txt   # TODO(Pedro): add requirements.txt with pinned versions
+   pip install -r requirements.txt   # requirements will be listed once the code is added
    ```
 2. Download the dataset from Kaggle and place it under `data/`.
 3. Open the training notebook in `notebooks/` (locally with a GPU, or in Google Colab) and run the cells in order.
 
 ## Results
 
-> **TODO(Pedro):** Add the final results here from the submitted group report, with the group's permission. Include the selected model, the evaluation metrics (test accuracy, QWK, macro F1, per-grade recall, off-by-2+ rate), and any caveats the report raises, such as shortcut learning and uncertainty on the rare Severe and Proliferative grades. Do not add numbers that are not in the submitted report.
+> Results will be added after final evaluation.
 
 ## License
 
