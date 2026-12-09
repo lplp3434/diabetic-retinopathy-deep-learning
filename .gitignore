@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Datasets (download from Kaggle; do not commit images)
+data/*
+!data/.gitkeep
+!data/README.md
+*.zip
+
+# Trained model weights (large binaries)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+models/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Secrets and credentials (never commit)
+.env
+.env.*
+*.pem
+*.key
+kaggle.json
+credentials
+credentials.*
